@@ -13,7 +13,10 @@
   <div *ngIf="isLoggedIn" class="dashboard-container">
     <header class="top-bar">
       <div class="logo">🎮 <span>GamerVault</span></div>
-      <button class="btn-exit" (click)="logout()">Cerrar Sesión</button>
+      <div class="header-actions">
+        <button class="btn-stats" (click)="goToStreamlit()">📊 Ver Estadísticas</button>
+        <button class="btn-exit" (click)="logout()">Cerrar Sesión</button>
+      </div>
     </header>
 
     <section class="hero-banner">

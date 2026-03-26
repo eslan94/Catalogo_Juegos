@@ -91,4 +91,8 @@ export class AppComponent implements OnInit {
     const empty = 5 - filled;
     return Array(empty).fill(0);
   }
+
+  goToStreamlit(){
+    window.open('http://localhost:8501', 'blank');
+  }
 }
