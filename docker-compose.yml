@@ -34,7 +34,7 @@ services:
 
   # Frontend (Angular + Nginx)
   frontend-web:
-    build: ./frontend
+    image: eslan94/catalogo_frontend:v2
     container_name: angular_app
     ports:
       - "80:80"
